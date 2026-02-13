@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Cycles | Ride the Horizon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1532298229144-0ee0c57515c5?q=80&w=2071&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .golden-text {
+            background: linear-gradient(45deg, #f59e0b, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .cycle-hover:hover img {
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-stone-900 text-stone-100">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 flex justify-between items-center px-6 py-4 glass-card">
+        <div class="text-2xl font-extrabold tracking-tighter uppercase italic">
+            HERO<span class="text-amber-500">CYCLES</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#home" class="hover:text-amber-500 transition">Home</a>
+            <a href="#models" class="hover:text-amber-500 transition">Models</a>
+            <a href="#specs" class="hover:text-amber-500 transition">Specs</a>
+            <a href="#contact" class="hover:text-amber-500 transition">Contact</a>
+        </div>
+        <button class="bg-amber-500 text-stone-900 px-6 py-2 rounded-full font-bold hover:bg-amber-400 transition">
+            Order Now
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="h-screen hero-gradient flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl">
+            <h1 class="text-5xl md:text-8xl font-black mb-6 leading-tight">
+                ADVENTURE AT <br> <span class="golden-text uppercase">Golden Hour</span>
+            </h1>
+            <p class="text-lg md:text-xl text-stone-300 mb-8 max-w-2xl mx-auto">
+                Built for the rugged trails and the setting sun. Experience the precision engineering of Hero mountain bikes as seen in our latest trail series.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#models" class="bg-white text-stone-900 px-10 py-4 rounded-full font-bold text-lg hover:bg-stone-200 transition">Explore Fleet</a>
+                <a href="#" class="border-2 border-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-stone-900 transition">Watch Film</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="specs" class="py-24 bg-stone-950 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="space-y-4">
+                <div class="w-12 h-12 bg-amber-500 rounded-lg flex items-center justify-center text-stone-900">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold">Ultra-Light Frame</h3>
+                <p class="text-stone-400">Advanced aluminum alloy frame designed for maximum durability with minimum weight, perfect for uphill climbs.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="w-12 h-12 bg-amber-500 rounded-lg flex items-center justify-center text-stone-900">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04kM12 21.75c-3.116 0-5.943-1.154-8.086-3.04" />
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold">Hydraulic Brakes</h3>
+                <p class="text-stone-400">Precision stopping power in all weather conditions. Control your descent with confidence and safety.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="w-12 h-12 bg-amber-500 rounded-lg flex items-center justify-center text-stone-900">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold">Terrain Adjust</h3>
+                <p class="text-stone-400">Adjustable front suspension to handle everything from smooth tarmac to rocky mountain paths.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="models" class="py-24 px-6 bg-stone-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl font-black uppercase mb-4">The Trail Series</h2>
+                    <p class="text-stone-400">Choose your weapon for the next outdoor expedition.</p>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <button class="text-amber-500 font-bold flex items-center gap-2">View All Models <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" /></svg></button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="glass-card rounded-3xl overflow-hidden cycle-hover group">
+                    <div class="h-64 bg-stone-800 flex items-center justify-center p-8">
+                        <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=2070&auto=format&fit=crop" alt="Hero Neon" class="w-full h-full object-cover rounded-xl transition-all duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="text-2xl font-bold">Hero Neon Pro</h4>
+                            <span class="text-amber-500 font-bold">$499</span>
+                        </div>
+                        <p class="text-stone-400 text-sm mb-6">Designed for entry-level trail riding with the same geometry as the photo reference.</p>
+                        <button class="w-full py-3 border border-stone-700 rounded-xl font-bold hover:bg-white hover:text-stone-900 transition">Quick View</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card rounded-3xl overflow-hidden cycle-hover">
+                    <div class="h-64 bg-stone-800 flex items-center justify-center p-8">
+                        <img src="https://images.unsplash.com/photo-1576435728678-68d0fbf94e91?q=80&w=2096&auto=format&fit=crop" alt="Hero Shadow" class="w-full h-full object-cover rounded-xl transition-all duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="text-2xl font-bold">Hero Shadow X</h4>
+                            <span class="text-amber-500 font-bold">$749</span>
+                        </div>
+                        <p class="text-stone-400 text-sm mb-6">All-black carbon fiber stealth frame with high-performance drivetrain.</p>
+                        <button class="w-full py-3 border border-stone-700 rounded-xl font-bold hover:bg-white hover:text-stone-900 transition">Quick View</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card rounded-3xl overflow-hidden cycle-hover">
+                    <div class="h-64 bg-stone-800 flex items-center justify-center p-8">
+                        <img src="https://images.unsplash.com/photo-1532298229144-0ee0c57515c5?q=80&w=2071&auto=format&fit=crop" alt="Hero Titan" class="w-full h-full object-cover rounded-xl transition-all duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="text-2xl font-bold">Hero Titan 29"</h4>
+                            <span class="text-amber-500 font-bold">$899</span>
+                        </div>
+                        <p class="text-stone-400 text-sm mb-6">Built for cross-country racing. Oversized wheels for superior obstacle clearance.</p>
+                        <button class="w-full py-3 border border-stone-700 rounded-xl font-bold hover:bg-white hover:text-stone-900 transition">Quick View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-6 relative overflow-hidden">
+        <div class="absolute inset-0 bg-amber-500 skew-y-3 translate-y-24"></div>
+        <div class="max-w-7xl mx-auto relative z-10 glass-card p-12 md:p-24 rounded-3xl text-center">
+            <h2 class="text-4xl md:text-6xl font-black mb-8 italic">Ready to ride your own Hero?</h2>
+            <p class="text-xl text-stone-300 mb-12 max-w-xl mx-auto">Join the community of 5 million riders who trust our engineering every single day.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <input type="email" placeholder="Enter your email" class="px-8 py-4 rounded-full bg-stone-800 border-none w-full md:w-96 focus:ring-2 focus:ring-amber-500 outline-none">
+                <button class="bg-amber-500 text-stone-900 px-12 py-4 rounded-full font-black uppercase hover:bg-amber-400 transition">Join the Pack</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-stone-950 py-16 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-stone-800 pb-12 mb-12">
+            <div class="space-y-6">
+                <div class="text-3xl font-black uppercase italic">HERO<span class="text-amber-500">CYCLES</span></div>
+                <p class="text-stone-400">Pioneering the world of cycling since 1956. Quality, durability, and freedom on two wheels.</p>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-xl">Quick Links</h5>
+                <ul class="space-y-4 text-stone-400">
+                    <li><a href="#" class="hover:text-amber-500 transition">Our History</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Maintenance Guide</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Find a Dealer</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Career</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-xl">Models</h5>
+                <ul class="space-y-4 text-stone-400">
+                    <li><a href="#" class="hover:text-amber-500 transition">Mountain Bikes</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Road Racers</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Electric Series</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Kids Range</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-xl">Contact Us</h5>
+                <p class="text-stone-400">Sakib Muhaimin</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-stone-500 text-sm">
+            <p>&copy; 2024 Hero Cycles Limited. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+                <a href="#" class="hover:text-white transition">Warranty Details</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
